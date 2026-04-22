@@ -16,14 +16,6 @@ I build scalable backend systems and infrastructure with a focus on performance,
 * Distributed systems design
 * Low-level performance optimization (Linux internals, networking, concurrency)
 
-#### How to reach me
-
-* Email: [saksham.saxena404@gmail.com](mailto:saksham.saxena404@gmail.com)
-* LinkedIn: [@sakkshm](https://linkedin.com/in/sakkshm)
-* Twitter/X: [@sakkshm](https://x.com/sakkshm) 
-* Portfolio: [sakkshm.me](sakkshm.me)
-
-
 <!--
 **sakkshm/sakkshm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
